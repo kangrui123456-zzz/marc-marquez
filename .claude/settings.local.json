@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open *)",
+      "WebSearch",
+      "WebFetch(domain:commons.wikimedia.org)",
+      "Bash(curl -sL -o hero-bg.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_M%C3%A1rquez_2019_Arag%C3%B3n_4.jpeg?width=1400)",
+      "Bash(curl -sL -o intro-portrait.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_M%C3%A1rquez_2019_Arag%C3%B3n_14.jpeg?width=800)",
+      "Bash(curl -sL -o gallery-1.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_M%C3%A1rquez_2019_Jerez_4.jpeg?width=800)",
+      "Bash(curl -sL -o gallery-2.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_M%C3%A1rquez_2019_Silverstone_3.jpeg?width=800)",
+      "Bash(curl -sL -o gallery-3.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_M%C3%A1rquez_2019_Brno_5.jpeg?width=800)",
+      "Bash(curl -sL -o tl-2010.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_M%C3%A1rquez_2010_Valencia.jpg?width=800)",
+      "Bash(curl -sL -o tl-2012.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_Marquez_Moto2_2012.jpg?width=800)",
+      "Bash(curl -sL -o tl-2013.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/2013_Honda_RC213V_of_Marc_M%C3%A1rquez_10.jpg?width=800)",
+      "Bash(curl -sL -o tl-2016.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_Marquez_Aragon_2016.jpg?width=800)",
+      "Bash(curl -sL -o tl-2017.jpg -w '%{http_code} %{size_download}\\\\n' https://commons.wikimedia.org/wiki/Special:FilePath/Marc_M%C3%A1rquez_2017_Arag%C3%B3n_4.jpg?width=800)",
+      "Bash(awk '{print $5, $NF}')",
+      "Bash(brew install *)",
+      "Bash(gh auth *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
